@@ -180,10 +180,10 @@
         layer_4 {
             display-name = "navigation";
             bindings = <
-&trans  &trans     &mkp MB4      &mkp RCLK  &mkp MB5        &trans    &trans     &mkp MB5        &mkp RCLK  &mkp MB4      &trans  &trans
-&trans  &trans     &msc SCRL_UP  &mkp LCLK  &msc SCRL_DOWN  &trans    &trans     &msc SCRL_DOWN  &mkp LCLK  &msc SCRL_UP  &trans  &trans
-&trans  &mkp LCLK  &trans        &trans     &trans          &trans    &trans     &trans          &trans     &trans        &trans  &trans
-                                 &trans     &trans          &trans    &kp LSHFT  &trans          &trans
+&trans  &tog 4  &mkp MB4      &mkp RCLK  &mkp MB5        &tog 4    &tog 4     &mkp MB5        &mkp RCLK  &mkp MB4      &tog 4  &trans
+&trans  &tog 4  &msc SCRL_UP  &mkp LCLK  &msc SCRL_DOWN  &tog 4    &tog 4     &msc SCRL_DOWN  &mkp LCLK  &msc SCRL_UP  &tog 4  &trans
+&trans  &tog 4  &tog 4        &tog 4     &tog 4          &tog 4    &tog 4     &tog 4          &tog 4     &tog 4        &tog 4  &trans
+                              &trans     &trans          &trans    &kp LSHFT  &trans          &trans
             >;
         };
 
