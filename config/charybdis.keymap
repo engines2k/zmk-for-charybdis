@@ -84,6 +84,44 @@
     behaviors {
     };
 
+    combos {
+        compatible = "zmk,combos";
+
+        jk_enter {
+            key-positions = <19 20>;
+            bindings = <&kp KP_ENTER>;
+            layers = <0 2>;
+        };
+
+        fj_escape {
+            key-positions = <16 19>;
+            bindings = <&kp ESC>;
+            layers = <0>;
+        };
+
+        df_escape {
+            key-positions = <15 16>;
+            bindings = <&kp ESC>;
+            layers = <0>;
+        };
+
+        sdf_naviate {
+            key-positions = <14 15 16>;
+            bindings = <&tog 4>;
+        };
+
+        jkl_navigate {
+            key-positions = <19 20 21>;
+            bindings = <&tog 4>;
+        };
+
+        m1m2_m3 {
+            key-positions = <3 15>;
+            bindings = <&mkp MCLK>;
+            layers = <4>;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
