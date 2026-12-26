@@ -122,6 +122,12 @@
             bindings = <&mkp MCLK>;
             layers = <4>;
         };
+
+        m1m2_m3_thumb {
+            key-positions = <36 37>;
+            bindings = <&mkp MCLK>;
+            layers = <2>;
+        };
     };
 
     keymap {
@@ -162,10 +168,10 @@
         layer_2_layer {
             display-name = "alt_2";
             bindings = <
-                &kp F1   &kp F2  &kp F3  &kp F4   &kp F5     &kp F6       &kp HOME  &kp PG_UP  &kp MINUS  &kp EQUAL  &kp BSLH  &trans
-                &kp TAB  &kp N1  &kp N2  &kp N3   &kp N4     &kp N5       &kp LEFT  &kp DOWN   &kp UP     &kp RIGHT  &trans    &trans
-                &kp F7   &kp F8  &kp F9  &kp F10  &kp F11    &kp F12      &kp END   &kp PG_DN  &kp LBKT   &kp RBKT   &trans    &trans
-                                         &trans   &mkp LCLK  &mkp RCLK    &trans    &trans     &trans
+                &kp F1   &kp F2  &kp F3  &kp F4     &kp F5     &kp F6     &kp HOME  &kp PG_UP  &kp MINUS  &kp EQUAL  &kp BSLH  &trans
+                &kp TAB  &kp N1  &kp N2  &kp N3     &kp N4     &kp N5     &kp LEFT  &kp DOWN   &kp UP     &kp RIGHT  &trans    &trans
+                &kp F7   &kp F8  &kp F9  &kp F10    &kp F11    &kp F12    &kp END   &kp PG_DN  &kp LBKT   &kp RBKT   &trans    &trans
+                                         &mkp LCLK  &mkp RCLK  &trans     &trans    &trans     &trans
             >;
             sensor-bindings = <&scroll_horizontal_encoder>, <&scroll_vertical_encoder>;
         };
