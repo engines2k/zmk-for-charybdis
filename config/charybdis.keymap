@@ -156,6 +156,11 @@
             if-layers = <3>;
             then-layer = <6>;
         };
+
+        scrolling {
+            if-layers = <5>;
+            then-layer = <7>;
+        };
     };
 
     keymap {
@@ -245,6 +250,7 @@
         };
 
         layer_7 {
+            display-name = "scrolling";
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
