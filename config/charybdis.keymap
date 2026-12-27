@@ -134,6 +134,18 @@
             bindings = <&tog 1>;
             layers = <0 1>;
         };
+
+        bootloader {
+            key-positions = <10 11>;
+            bindings = <&bootloader>;
+            timeout-ms = <2000>;
+        };
+
+        bootloader_l {
+            key-positions = <0 1>;
+            bindings = <&bootloader>;
+            timeout-ms = <2000>;
+        };
     };
 
     keymap {
