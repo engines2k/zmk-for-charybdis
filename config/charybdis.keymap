@@ -197,9 +197,9 @@
             display-name = "alt_2";
             bindings = <
                 &kp F1  &kp F2  &kp F3  &kp F4     &kp F5     &kp F6       &kp HOME  &kp PG_UP  &kp MINUS  &kp EQUAL  &kp BSLH  &trans
-                &mo 6   &kp N1  &kp N2  &kp N3     &kp N4     &kp N5       &kp LEFT  &kp DOWN   &kp UP     &kp RIGHT  &trans    &trans
+                &trans  &kp N1  &kp N2  &kp N3     &kp N4     &kp N5       &kp LEFT  &kp DOWN   &kp UP     &kp RIGHT  &trans    &trans
                 &trans  &kp F8  &kp F9  &kp F10    &kp F11    &kp F12      &kp END   &kp PG_DN  &kp LBKT   &kp RBKT   &trans    &trans
-                                        &mkp LCLK  &mkp RCLK  &mkp MCLK    &trans    &trans     &trans
+                                        &mkp LCLK  &mkp RCLK  &mkp MCLK    &trans    &trans     &mo 6
             >;
             sensor-bindings = <&scroll_horizontal_encoder>, <&scroll_vertical_encoder>;
         };
