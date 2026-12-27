@@ -90,7 +90,7 @@
 
         jk_enter {
             key-positions = <19 20>;
-            bindings = <&kp KP_ENTER>;
+            bindings = <&kp RET>;
             layers = <0 3>;
         };
 
