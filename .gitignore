@@ -1,0 +1,18 @@
+# Local ZMK/Zephyr workspace and dependencies
+.west/
+.venv/
+.zephyr-sdk-*/
+zephyr-sdk-*/
+zmk/
+zephyr/
+modules/
+zmk-pmw3610-driver/
+
+# Build outputs and firmware artifacts
+build/
+firmware/
+*.uf2
+
+# Python bytecode
+__pycache__/
+*.py[cod]
